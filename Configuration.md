@@ -2,7 +2,7 @@ All the configuration can be done through environmental variables.
 
 | Name                | Desc.              | Default               |
 |---------------------|--------------------|-----------------------|
-| `MITERU_DB`         | Database URL       | `miteru.db` (SQLite3) |
+| `MITERU_DATABASE`         | Database URL       | `miteru.db` (SQLite3) |
 | `SLACK_WEBHOOK_URL` | Slack webhook URL  |                       |
 | `SLACK_CHANNEL`     | Slack channel name | `#general`            |
 | `URLSCAN_API_KEY`   | urlscan.io API key |                       |
@@ -13,7 +13,7 @@ See the following each section for more details.
 
 Miteru records findings in the database. SQLite3, PostgreSQL and MySQL are supported. (defaults to SQLite3)
 
-You can set a database URL through the environment variable `MITERU_DB`. (defaults to `miteru.db`)
+You can set a database URL through the environment variable `MITERU_DATABASE`. (defaults to `miteru.db`)
 
 - SQLite3: `{filepath}.db` or `sqlite://{filepath}.db`
 - MySQL: `mysql2://username:password@host:3306/database`
