@@ -31,5 +31,5 @@ $ cd miteru
 $ docker build docker -t miteru
 
 # auto-download phishing kit(s) into the host machines's /tmp directory
-$ docker run --rm -v /tmp:/tmp miteru execute --auto-download
+$ docker run --rm -v /tmp:/tmp miteru --auto-download
 ```
