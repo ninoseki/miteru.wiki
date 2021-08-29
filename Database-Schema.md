@@ -1,6 +1,4 @@
-## Database schema
-
-**records** table
+## records table
 
 | Column name   | Data type | Not null | Auto increment | Description                              |
 |---------------|-----------|----------|----------------|------------------------------------------|
