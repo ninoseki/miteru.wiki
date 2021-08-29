@@ -27,7 +27,7 @@ $ gem install pg
 
 ```bash
 $ git clone https://github.com/ninoseki/miteru
-
+$ cd miteru
 $ docker build docker -t miteru
 
 # auto-download phishing kit(s) into the host machines's /tmp directory
