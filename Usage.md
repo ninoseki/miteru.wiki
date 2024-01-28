@@ -1,8 +1,10 @@
 ```bash
-$ miteru
 Commands:
+  miteru db              # Sub commands for DB
   miteru execute         # Execute the crawler
   miteru help [COMMAND]  # Describe available commands or one specific command
+  miteru sidekiq         # Start Sidekiq
+  miteru web             # Start the web app
 ```
 
 ```bash
@@ -11,25 +13,21 @@ Usage:
   miteru execute
 
 Options:
-  [--auto-download], [--no-auto-download]              # Enable or disable auto-download of phishing kits
-  [--ayashige], [--no-ayashige]                        # Enable or disable Ayashige(ninoseki/ayashige) feed
+  [--auto-download], [--no-auto-download]              # Enable or disable auto-downloading of phishing kits
+                                                       # Default: false
   [--directory-traveling], [--no-directory-traveling]  # Enable or disable directory traveling
+                                                       # Default: false
   [--download-to=DOWNLOAD_TO]                          # Directory to download phishing kits
                                                        # Default: /tmp
-  [--post-to-slack], [--no-post-to-slack]              # Enable or disable Slack notification
-  [--size=N]                                           # Number of urlscan.io's results to fetch. (Max: 10,000)
-                                                       # Default: 100
   [--threads=N]                                        # Number of threads to use
-  [--verbose], [--no-verbose]                          
+                                                       # Default: 10
+  [--verbose], [--no-verbose]
                                                        # Default: true
 ```
 
-## Examples
+Note that you have to initialize the database first. Otherwise `miteru execute` will fail.
 
-### Aasciinema cast
-
-[![asciicast](https://asciinema.org/a/hHpkHhMLiiv17gmdRhVMtZWwM.svg)](https://asciinema.org/a/hHpkHhMLiiv17gmdRhVMtZWwM)
-
-### Slack notification
-
-![img](https://raw.githubusercontent.com/ninoseki/miteru/master/screenshots/slack.png)
+```bash
+miteru db migrate
+miteru execute
+```
