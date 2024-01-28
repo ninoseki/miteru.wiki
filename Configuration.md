@@ -3,9 +3,9 @@ All the configuration can be done through environmental variables.
 | Name                            | Desc.                                    | Default                       |
 | ------------------------------- | ---------------------------------------- | ----------------------------- |
 | `DATABASE_URL`                  | Database URL                             | `sqlite3:miteru.db` (SQLite3) |
-| `AUTO_DOWNLOAD`                 | Whether to automatically download or not | false                         |
+| `AUTO_DOWNLOAD`                 | Whether to automatically download kits or not | false                         |
 | `DIRECTORY_TRAVELING`           | Whether to do directory traveling or not | false                         |
-| `DOWNLOAD_TO`                   | Whether to download                      | `/tmp`                        |
+| `DOWNLOAD_TO`                   | Whether to download kits                     | `/tmp`                        |
 | `FILE_MAX_SIZE`                 | File max size                            | 1,073,741,824                 |
 | `API_TIMEOUT`                   | API timeout in seconds                   | 60                            |
 | `HTTP_TIMEOUT`                  | HTTP timeout in seconds                  | 60                            |
