@@ -1,10 +1,10 @@
 ## Requirements
 
 - Runtime:
-  - Ruby (2.7+ / 3.0+)
+  - Ruby (3.1+)
 - Database:
   - SQLite3
-  - PostgreSQL (v12)
+  - PostgreSQL (v16)
   - MySQL (v8)
 
 ## Installation
@@ -23,13 +23,3 @@ $ gem install mysql2
 $ gem install pg
 ```
 
-## Docker
-
-```bash
-$ git clone https://github.com/ninoseki/miteru
-$ cd miteru
-$ docker build docker -t miteru
-
-# auto-download phishing kit(s) into the host machines's /tmp directory
-$ docker run --rm -v /tmp:/tmp miteru execute --auto-download
-```
