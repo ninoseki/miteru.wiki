@@ -17,7 +17,8 @@ All the configuration can be done through environmental variables.
 | `SLACK_CHANNEL`                 | Slack channel name                       | `#general`                    |
 | `URLSCAN_API_KEY`               | urlscan.io API key                       |                               |
 | `URLSCAN_SUBMISSION_VISIBILITY` | urlscan.io submission visibility         | `public`                      |
-| `URLSCAN_DATE_CONDITION`        | urlscan.io date condition                | `>now-1h`                     |
+| `URLSCAN_BASE_CONDITION`        | urlscan.io basde condition                | `task.method:automatic AND NOT task.source:urlscan-observe`                     |
+| `URLSCAN_DATE_CONDITION`        | urlscan.io date condition                | `date:>now-1h`                     |
 | `VERBOSE`                       | Whether to allow verbose logging or not  | false                         |
 
 ## Database settings
