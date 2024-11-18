@@ -6,6 +6,7 @@
   - SQLite3
   - PostgreSQL (v16)
   - MySQL (v8)
+- Redis
 
 ## Installation
 
