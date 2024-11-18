@@ -12,7 +12,6 @@ All the configuration can be done through environmental variables.
 | `DOWNLOAD_TIMEOUT`              | Download timeout in seconds              | 60                            |
 | `SENTRY_DSN`                    | Sentry DSN                               |                               |
 | `SENTRY_TRACE_SAMPLE_RATE`      | Sentry trace sample rate                 | 0.25                          |
-| `THREADS`                       | A number of threads                      |                               |
 | `SLACK_WEBHOOK_URL`             | Slack webhook URL                        |                               |
 | `SLACK_CHANNEL`                 | Slack channel name                       | `#general`                    |
 | `URLSCAN_API_KEY`               | urlscan.io API key                       |                               |
